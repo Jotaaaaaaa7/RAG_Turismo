@@ -1,0 +1,18 @@
+{
+  "turns": [
+    {
+      "user": "hola",
+      "assistant": "⚠️ No se pudo obtener la respuesta de la IA.",
+      "server_latency_ms": 0,
+      "client_latency_ms": 2039,
+      "has_citations": false,
+      "tools_used": [],
+      "timestamp": 1756076858.8179743
+    }
+  ],
+  "base_url": "http://127.0.0.1:8000",
+  "active_session_id": "ae9ad227-bc88-4216-8dd5-53933716f817",
+  "conversation_name": "hola",
+  "export_timestamp": 1756076867.9387543,
+  "saved_at": 1756076867.9387543
+}
